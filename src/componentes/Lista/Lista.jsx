@@ -1,18 +1,16 @@
 import { Boton } from "../Boton/Boton";
 
-export default function Lista() {
+export default function Lista({ tareas }) {
     return (
         <>
             <h3>Tareas</h3>
-            <article className={styles.cardTarea}>
-                <p>Primera {/*input.tarea */}</p>
+            <article>
+                {tareas.map((item) => (
+                    <p>pççaqui estamos</p>
+                ))}
 
-                <p className={styles.descripcion}>
-                    Descripción: {/*input.description*/}
-                </p>
-
-                <Boton {/* pendiente */}/>
-                <Boton {/* finalizar */}/>
+                <Boton />
+                <Boton />
             </article>
         </>
     );
