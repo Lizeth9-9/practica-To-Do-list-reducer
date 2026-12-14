@@ -1,4 +1,3 @@
-import { useReducer } from "react";
 import { UseListaTareas } from "../../reduces/todolist";
 import { Boton } from "../Boton/Boton";
 
@@ -6,10 +5,10 @@ export const Form = () => {
     const { handleNewTarea } = UseListaTareas();
 
     const handleSubmit = (ev) => {
-         console.log(ev)
+        console.log(ev);
         ev.preventDefault();
         const valorTarea = ev.target.tarea.value.trim().toUpperCase();
-       console.log(valorTarea)
+        console.log(valorTarea);
         const valorDescripcion = ev.target.descripcion.value
             .trim()
             .toUpperCase();
@@ -29,13 +28,8 @@ export const Form = () => {
     };
 
     return (
-        <form action="" onSubmit={handleSubmit} >
-            <input
-                type="text"
-                name="tarea"
-                placeholder="Buscar tarea"
-            
-            />
+        <form action="" onSubmit={handleSubmit}>
+            <input type="text" name="tarea" placeholder="Buscar tarea" />
             <textarea
                 name="descripcion"
                 id="descripcion"

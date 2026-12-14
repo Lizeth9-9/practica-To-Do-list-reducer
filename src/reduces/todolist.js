@@ -7,9 +7,8 @@ const init = () => {
 };
 
 export const UseListaTareas = () => {
-    
     const [tareas, dispatch] = useReducer(todoReducer, [], init);
-    
+
     useEffect(() => {
         localStorage.setItem("tareas", JSON.stringify(tareas));
     }, [tareas]);
