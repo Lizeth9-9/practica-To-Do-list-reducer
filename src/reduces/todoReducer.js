@@ -1,13 +1,17 @@
 export const todoReducer = (state, action) => {
     switch (action.type) {
-        case "[tareas] add tarea":
+        case "add tarea":
             return [...state, action.payload];
 
-        case "[tareas] delete tarea":
+        case "delete tarea":
             return state.filter((tarea) => tarea.id !== action.payload);
 
-        case "[tareas] toogle tarea":
-            return state.map((tarea) => console.log(tarea));
+        case "toogle tarea":
+            return state.map((tarea) =>
+                tarea.id === action.payload
+                    ? { ...tarea, pendiente: !tarea.pendiente }
+                    : tarea,
+            );
 
         default:
             return state;

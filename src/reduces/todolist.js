@@ -24,7 +24,7 @@ export const UseListaTareas = () => {
     const handleDeleteTarea = (id) => {
         const action = {
             type: "delete tarea",
-            payload: newTarea,
+            payload: id,
         };
         dispatch(action);
     };
@@ -32,7 +32,7 @@ export const UseListaTareas = () => {
     const handleToogleTodo = (id) => {
         const action = {
             type: "toogle tarea",
-            payload: newTarea,
+            payload: id,
         };
         dispatch(action);
     };
