@@ -1,21 +1,18 @@
-import { UseListaTareas } from "../../reduces/todolist";
-import { Boton } from "../Boton/Boton";
+
 import styles from "./Form.module.css";
 
-export const Form = () => {
-    const { handleNewTarea } = UseListaTareas();
+export const Form = ({ handleNewTarea }) => {
 
     const handleSubmit = (ev) => {
-        console.log(ev);
+        console.log("entra")
         ev.preventDefault();
         const valorTarea = ev.target.tarea.value.trim().toUpperCase();
-        console.log(valorTarea);
         const valorDescripcion = ev.target.descripcion.value
             .trim()
             .toUpperCase();
 
         if (!valorTarea) return;
-
+ 
         const newTarea = {
             id: Date.now(),
             tarea: valorTarea,
@@ -29,7 +26,7 @@ export const Form = () => {
     };
 
     return (
-        <form action="" onSubmit={handleSubmit}>
+        <form onSubmit={handleSubmit}>
             <input
                 type="text"
                 name="tarea"
@@ -42,7 +39,9 @@ export const Form = () => {
                 placeholder="descripcion"
                 className={styles.inputDescripcion}
             ></textarea>
-            <Boton />
+            <button type="submit" className={styles.botonSubmit} >
+                Añadir
+            </button>
         </form>
     );
 };

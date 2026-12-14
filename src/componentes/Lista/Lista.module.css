@@ -1,3 +1,9 @@
+.article {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
 .tareas,
 .subtitulo {
     margin-top: 20px;
@@ -16,4 +22,8 @@
     color: var(--text-primary);
     text-transform: capitalize; /*letra mayus primera*/
     border-bottom: 1px solid var(--border-color);
+}
+.resuelto {
+    color: var(--text-secondary);
+    text-decoration: line-through;
 }

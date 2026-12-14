@@ -1,12 +1,16 @@
 import styles from './Boton.module.css'
 
-export const Boton = () => {
-    {
-        /* 3 funcionalidades SUBMIT, ELIMNAR, ACTUALIZAR -PENDIENTE */
-    }
+
+export const Boton = ({ newTarea, handleDeleteTarea, handleToogleTarea, }) => {
     return (
-        <button type="submit" className={styles.botonSubmit} >
-            Buscar
-        </button>
-    );
-};
+        <>
+            <button className={`${styles.botonLista} ${newTarea.pendiente ? styles.botonResuelto : styles.botonPendiente}`}
+            onClick= {() => handleToogleTarea(newTarea.id)}>
+                {newTarea.pendiente ? "Pendiente" : "Resuelto"}
+            </button>
+             <button className={styles.botonLista} onClick={() => handleDeleteTarea(newTarea.id)}>
+                Eliminar
+            </button>
+        </>
+    )
+}

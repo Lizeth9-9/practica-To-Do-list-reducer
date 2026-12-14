@@ -3,10 +3,10 @@ import { useEffect } from "react";
 import { todoReducer } from "./todoReducer";
 
 const init = () => {
-    return JSON.parse(localStorage.getItem("tareas") || "[]");
+    return JSON.parse(localStorage.getItem('tareas')) || [];
 };
 
-export const UseListaTareas = () => {
+export const useListaTareas = () => {
     const [tareas, dispatch] = useReducer(todoReducer, [], init);
 
     useEffect(() => {
@@ -29,7 +29,7 @@ export const UseListaTareas = () => {
         dispatch(action);
     };
 
-    const handleToogleTodo = (id) => {
+    const handleToogleTarea = (id) => {
         const action = {
             type: "toogle tarea",
             payload: id,
@@ -41,6 +41,6 @@ export const UseListaTareas = () => {
         tareas,
         handleNewTarea,
         handleDeleteTarea,
-        handleToogleTodo,
+        handleToogleTarea,
     };
 };

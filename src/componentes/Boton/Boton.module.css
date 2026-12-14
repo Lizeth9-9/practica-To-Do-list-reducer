@@ -1,11 +1,17 @@
-.botonSubmit {
+.botonLista {
     background-color: var(--accent-color);
     color: var(--bg-primary);
     border: none;
     border-radius: var(--radius);
-    padding: 10px 20px;
-    font-size: 0.95rem;
+    padding: 5px 8px;
+    font-size: 0.8rem;
     font-weight: 500;
     font-family: inherit;
-    margin: 20px;
-    }
+    margin: 5px;
+}
+
+.botonResuelto {
+    background-color: var(--bg-primary);
+    color: var(--accent-color);
+}
+
