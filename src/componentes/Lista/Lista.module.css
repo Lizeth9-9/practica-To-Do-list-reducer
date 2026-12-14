@@ -1,0 +1,19 @@
+.tareas,
+.subtitulo {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    color: var(--text-primary);
+    text-transform: capitalize; /*letra mayus primera*/
+    border-bottom: 1px solid var(--border-color);
+}
+
+.tareaArticle,
+.descripcionArticle {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    color: var(--text-primary);
+    text-transform: capitalize; /*letra mayus primera*/
+    border-bottom: 1px solid var(--border-color);
+}

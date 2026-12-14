@@ -6,7 +6,7 @@ function App() {
     return (
         <>
             <header>
-                <p>Practica Ti Do Lits</p>
+                <p>Practica To Do Lits</p>
             </header>
 
             <main>

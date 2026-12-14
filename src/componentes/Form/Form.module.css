@@ -1,0 +1,25 @@
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.inputTarea,
+.inputDescripcion {
+    width: 100%;
+    /* flex: 1; */
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+.inputDescripcion {
+    margin-top: 50px;
+    min-height: 150px;
+    resize: vertical;
+}

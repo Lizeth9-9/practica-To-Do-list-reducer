@@ -1,0 +1,24 @@
+/* Para colores y letra base */
+:root {
+    --bg-primary: #f0ecec;
+    --bg-secondary: #adcceb;
+    --text-primary: #141f33;
+    --text-secondary: #374765;
+    --accent-color: #000000; /* Un solo color de acento fuerte */
+    --border-color: #e5e7eb;
+    --radius: 8px;
+    --font-sans: system-ui, -apple-system, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    line-height: 2;
+}

@@ -6,7 +6,6 @@ export const todoReducer = (state, action) => {
         case "delete tarea":
             return state.filter((tarea) => tarea.id !== action.payload);
 
-
             case "toogle tarea":
             return state.map((tarea) =>
                 tarea.id === action.payload
